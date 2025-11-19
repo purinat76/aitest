@@ -1,0 +1,7 @@
+{
+  "name": "JASON Data Collection Dashboard with user",
+  "description": "A data collection application where users can input information into six fields either by typing or using voice transcription. All collected data is displayed in a searchable dashboard.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
